@@ -1,0 +1,10 @@
+Acme Digital Solutions Company Information
+
+Founded: 2018
+Location: Seattle, Washington
+Services: Web development, Mobile apps, Cloud infrastructure
+Pricing: Web dev $85/hour, Mobile dev $95/hour
+Team Size: 32 employees including 18 software engineers
+Contact: info@acmedigital.com, Phone: +1 (206) 555-0123
+
+We specialize in React, Next.js, Node.js, and cloud solutions on AWS and Google Cloud.
